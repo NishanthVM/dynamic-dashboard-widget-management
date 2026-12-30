@@ -1,0 +1,156 @@
+{
+  "categories": [
+    {
+      "id": "cspm-executive",
+      "name": "CSPM Executive Dashboard",
+      "shortName": "CSPM",
+      "description": "Cloud security posture management overview"
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "shortName": "CWPP",
+      "description": "Cloud workload protection alerts"
+    },
+    {
+      "id": "registry-scan",
+      "name": "Registry Scan",
+      "shortName": "Image",
+      "description": "Container registry security overview"
+    },
+    {
+      "id": "cloud-security",
+      "name": "Cloud Security Overview",
+      "shortName": "Cloud",
+      "description": "Threats, score and infrastructure health"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "widget-001",
+      "name": "Cloud Accounts",
+      "text": "Cloud accounts linked to this workspace, by connection status.",
+      "type": "donut",
+      "total": 2,
+      "segments": [
+        { "label": "Connected", "value": 2, "color": "#557aff" },
+        { "label": "Not Connected", "value": 2, "color": "#e5ebff" }
+      ]
+    },
+    {
+      "id": "widget-002",
+      "name": "Cloud Account Risk Assessment",
+      "text": "Results of the latest posture checks across all accounts.",
+      "type": "donut",
+      "segments": [
+        { "label": "Failed", "value": 1689, "color": "#ba1512" },
+        { "label": "Warning", "value": 681, "color": "#fad835" },
+        { "label": "Not available", "value": 36, "color": "#cbd1df" },
+        { "label": "Passed", "value": 7253, "color": "#1da65d" }
+      ]
+    },
+    {
+      "id": "widget-003",
+      "name": "Top 5 Namespace Specific Alerts",
+      "text": "Namespaces that raised the most alerts.",
+      "type": "bar",
+      "segments": []
+    },
+    {
+      "id": "widget-004",
+      "name": "Workload Alerts",
+      "text": "Runtime alerts raised by protected workloads.",
+      "type": "bar",
+      "segments": []
+    },
+    {
+      "id": "widget-005",
+      "name": "Image Risk Assessment",
+      "text": "Vulnerabilities found in scanned images, by severity.",
+      "type": "bar",
+      "totalLabel": "Total Vulnerabilities",
+      "segments": [
+        { "label": "Critical", "value": 9, "color": "#6e130a" },
+        { "label": "High", "value": 150, "color": "#ca2b1d" },
+        { "label": "Medium", "value": 775, "color": "#ee9134" },
+        { "label": "Low", "value": 503, "color": "#f4c645" },
+        { "label": "Unknown", "value": 33, "color": "#aaaaaa" }
+      ]
+    },
+    {
+      "id": "widget-006",
+      "name": "Image Security Issues",
+      "text": "Issues detected in registry images, by severity.",
+      "type": "bar",
+      "total": 2,
+      "totalLabel": "Total Images",
+      "segments": [
+        { "label": "Critical", "value": 2, "color": "#6e130a" },
+        { "label": "High", "value": 2, "color": "#ca2b1d" },
+        { "label": "Medium", "value": 2, "color": "#ee9134" },
+        { "label": "Low", "value": 1, "color": "#f4c645" },
+        { "label": "Unknown", "value": 1, "color": "#aaaaaa" }
+      ]
+    },
+    {
+      "id": "widget-007",
+      "name": "Cloud Security Score",
+      "text": "Checks that count towards the overall security score.",
+      "type": "donut",
+      "total": 82,
+      "totalLabel": "Out of 100",
+      "segments": [
+        { "label": "Achieved", "value": 82, "color": "#1da65d" },
+        { "label": "Remaining", "value": 18, "color": "#cbd1df" }
+      ]
+    },
+    {
+      "id": "widget-008",
+      "name": "Threat Detection",
+      "text": "7 suspicious activities were detected in the last 24 hours. 5 were blocked automatically and 2 are waiting for review.",
+      "type": "text"
+    },
+    {
+      "id": "widget-009",
+      "name": "Cloud Infrastructure Monitoring",
+      "text": "348 resources are monitored across 6 regions. 341 are healthy, 5 are degraded and 2 are unreachable.",
+      "type": "text"
+    },
+    {
+      "id": "widget-010",
+      "name": "Security Findings",
+      "text": "24 critical findings require attention. The oldest has been open for 12 days.",
+      "type": "text"
+    },
+    {
+      "id": "widget-011",
+      "name": "Compliance Overview",
+      "text": "Controls passing across CIS, SOC 2 and ISO 27001.",
+      "type": "bar",
+      "totalLabel": "Total Controls",
+      "segments": [
+        { "label": "Passing", "value": 412, "color": "#1da65d" },
+        { "label": "Failing", "value": 38, "color": "#ca2b1d" },
+        { "label": "Not assessed", "value": 26, "color": "#aaaaaa" }
+      ]
+    },
+    {
+      "id": "widget-012",
+      "name": "Registry Overview",
+      "text": "4 registries are connected, holding 186 repositories. The last full scan finished 3 hours ago.",
+      "type": "text"
+    },
+    {
+      "id": "widget-013",
+      "name": "Container Security",
+      "text": "96 running containers were checked. 9 run as root and 4 use an image with a known critical vulnerability.",
+      "type": "text"
+    }
+  ],
+  "categoryWidgetIds": {
+    "cspm-executive": ["widget-001", "widget-002"],
+    "cwpp": ["widget-003", "widget-004"],
+    "registry-scan": ["widget-005", "widget-006"],
+    "cloud-security": ["widget-007", "widget-008", "widget-009", "widget-010", "widget-001"]
+  }
+}

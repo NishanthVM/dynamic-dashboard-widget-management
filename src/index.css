@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+
+  --color-canvas: #f2f5fa;
+  --color-ghost: #fcfcfd;
+  --color-line: #dfe3ea;
+  --color-field: #ddebff;
+  --color-ink: #0b0d17;
+  --color-muted: #5b6473;
+  --color-navy: #15157d;
+  --color-navy-deep: #0f1b43;
+  --color-danger: #ba1512;
+
+  --radius-card: 1rem;
+  --shadow-card: 0 4px 20px rgb(15 27 67 / 0.04);
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-sm text-ink antialiased;
+  }
+
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-navy);
+    outline-offset: 2px;
+  }
+
+  /* Lock the page behind an open dialog. Touch only: hiding a desktop scrollbar shifts the layout. */
+  @media (pointer: coarse) {
+    html:has(dialog[open]) {
+      overflow: hidden;
+    }
+  }
+}
